@@ -1,3 +1,4 @@
+set -x  # prints every command as it runs
 # Creating directory 
 mkdir -p src
 mkdir -p research 
