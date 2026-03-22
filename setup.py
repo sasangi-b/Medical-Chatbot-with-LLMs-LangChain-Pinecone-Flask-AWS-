@@ -1,7 +1,7 @@
 from setuptools import find_packages, setup
 
 setup(
-    name="medical_chatbot",
+    name="medical-chatbot",
     version="0.1.0",
     author="Sasangi Bandara",
     author_email="sasangibandara2002@gmail.com",
